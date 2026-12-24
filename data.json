@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 15:12 +0800",
+  "generated_at": "2026-12-24 18:30 +0800",
   "last_run_claude": "2026-12-24T15:06:19.218747+08:00",
   "last_run_agy": "2026-12-24T15:06:23.197661+08:00",
   "positions": [
@@ -18,17 +18,22 @@
         45666.0,
         44468.0
       ],
-      "status": "open",
+      "status": "stopped",
       "fills": [
         {
           "ts": "12-24 13:00",
           "type": "entry",
           "price": 47800.0
+        },
+        {
+          "ts": "12-24 18:00",
+          "type": "stop",
+          "price": 48200.0
         }
       ],
       "created_at": "2026-12-24T09:30:09.416118+08:00",
-      "closed_at": null,
-      "actual_r": null,
+      "closed_at": "2026-12-24 18:00",
+      "actual_r": -1.0,
       "score": null,
       "rationale": ""
     },
@@ -126,7 +131,7 @@
     }
   ],
   "latest_bias": {
-    "ts": "2026-12-24 15:06 UTC+08:00 · engine=claude",
+    "ts": "2026-12-24 15:06 UTC+08:00 · engine=agy",
     "rows": [
       {
         "sym": "BTC",
@@ -158,7 +163,7 @@
       },
       {
         "sym": "SOL",
-        "last": 59.61,
+        "last": 59.62,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "折價"
@@ -186,7 +191,7 @@
       },
       {
         "sym": "ZEC",
-        "last": 725.2,
+        "last": 725.1,
         "ema_side": "下",
         "trend": "區間擴張",
         "pos": "折價"
@@ -344,6 +349,12 @@
       "engine": "agy",
       "text": "**停損：** `0.2896`（置於日線空方 FVG 上緣 `0.2885` 外側；停損距離 `0.00285`，約 `0.73` 個日線 ATR，符合 ≥ 0.5 ATR 規範）",
       "kind": "error"
+    },
+    {
+      "ts": "2026-12-24 18:15",
+      "engine": "claude",
+      "text": "BTCUSDT short ❌ 停損 12-24 18:00 @ 48200.0",
+      "kind": "error"
     }
   ],
   "compare": {
@@ -357,9 +368,9 @@
     ],
     "only_agy": [],
     "claude": {
-      "wr": null,
-      "avg_r": null,
-      "n": 0
+      "wr": 0.0,
+      "avg_r": -1.0,
+      "n": 1
     },
     "agy": {
       "wr": null,
