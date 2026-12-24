@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>加密模擬單面板</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0e14">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>加密模擬單面板</h1>
+  <p class="sub">未下單、不碰 autotrading。所有數字來自公開幣安行情的模擬追蹤。</p>
+  <p class="meta"><span id="meta-updated">—</span>　<span id="meta-engine">—</span></p>
+</header>
+<nav class="tabs">
+  <button data-tab="open" class="active">進行中</button>
+  <button data-tab="done">已結束</button>
+  <button data-tab="compare">兩家對照</button>
+  <button data-tab="logs">掃盤日誌</button>
+</nav>
+<main>
+  <section id="tab-open" class="tab active">
+    <h2>進行中（pending／open）</h2>
+    <div id="open-table"></div>
+  </section>
+  <section id="tab-done" class="tab">
+    <h2>已結束</h2>
+    <div class="stats">
+      <div class="stat"><span class="k">勝率</span><span class="v" id="stat-wr">—</span></div>
+      <div class="stat"><span class="k">平均 R</span><span class="v" id="stat-avgr">—</span></div>
+      <div class="stat"><span class="k">累積 R</span><span class="v" id="stat-sumr">—</span></div>
+    </div>
+    <canvas id="rchart" width="320" height="160"></canvas>
+    <div id="done-table"></div>
+  </section>
+  <section id="tab-compare" class="tab">
+    <h2>Claude 版 vs agy 版（三天平行試跑 12/24–12/27）</h2>
+    <div id="compare-pane"></div>
+  </section>
+  <section id="tab-logs" class="tab">
+    <h2>掃盤執行紀錄</h2>
+    <div id="logs-pane"></div>
+  </section>
+</main>
+<footer>
+  <p>純結構判讀、未回測、未下單。模擬單紀錄，公開可見。</p>
+</footer>
+<script src="app.js"></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(()=>{}));
+  }
+</script>
+</body>
+</html>

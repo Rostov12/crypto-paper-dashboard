@@ -1,0 +1,157 @@
+{
+  "generated_at": "2026-12-24 11:12 +0800",
+  "last_run_claude": "2026-12-24T10:36:16.750967+08:00",
+  "last_run_agy": null,
+  "positions": [
+    {
+      "engine": "claude",
+      "id": "BTC_short_20261224",
+      "symbol": "BTCUSDT",
+      "direction": "short",
+      "entry_zone": [
+        47700.0,
+        47900.0
+      ],
+      "stop": 48200.0,
+      "targets": [
+        46133.0,
+        45666.0,
+        44468.0
+      ],
+      "status": "pending",
+      "fills": [],
+      "created_at": "2026-12-24T09:30:09.416118+08:00",
+      "closed_at": null,
+      "actual_r": null,
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "engine": "claude",
+      "id": "TRX_long_20261224",
+      "symbol": "TRXUSDT",
+      "direction": "long",
+      "entry_zone": [
+        0.2805,
+        0.283
+      ],
+      "stop": 0.277,
+      "targets": [
+        0.2879,
+        0.308,
+        0.3242
+      ],
+      "status": "pending",
+      "fills": [],
+      "created_at": "2026-12-24T09:30:09.416118+08:00",
+      "closed_at": null,
+      "actual_r": null,
+      "score": null,
+      "rationale": ""
+    },
+    {
+      "engine": "claude",
+      "id": "ETH_short_20261224_1036",
+      "symbol": "ETHUSDT",
+      "direction": "short",
+      "entry_zone": [
+        1580,
+        1610
+      ],
+      "stop": 1650,
+      "targets": [
+        1483,
+        1446,
+        1304.55
+      ],
+      "status": "pending",
+      "fills": [],
+      "created_at": "2026-12-24T10:36:16.750967+08:00",
+      "closed_at": null,
+      "actual_r": null,
+      "score": 7,
+      "rationale": "日線 LH/LL，收在 EMA125 下方 18.7%。反彈至 1,580–1,610 會先掃 12/19 前高 1,589.97 與 4 小時前高 1,584.57，位置屬 36 根區間溢價區。下方有 4 小時前低 1,483、日線空方 FVG 下緣 1,446 與日線前低 1,304.55 作流動性目標。資金費率微正、未平倉量 7 天 +13%，槓桿略偏多但不極端。需 1 小時收盤結構轉換才進場，4 小時收盤站上 1,650 或 5 天內未觸發即作廢。週線未檢查。"
+    }
+  ],
+  "latest_bias": {
+    "ts": "2026-12-24 10:36 UTC+08:00",
+    "rows": []
+  },
+  "recent_events": [
+    {
+      "ts": "2026-12-24 09:30",
+      "engine": "claude",
+      "text": "錯誤：FIGR_HELOC: <HTTPError 400: 'Bad Request'>；LEO: <HTTPError 400: 'Bad Request'>",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-24 09:30",
+      "engine": "claude",
+      "text": "進場區 47700.0–47900.0；停損 48200.0；目標 46133.0/45666.0/44468.0",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-24 09:30",
+      "engine": "claude",
+      "text": "進場區 0.2805–0.283；停損 0.277；目標 0.2879/0.308/0.3242",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-24 09:46",
+      "engine": "claude",
+      "text": "錯誤：FIGR_HELOC: <HTTPError 400: 'Bad Request'>；LEO: <HTTPError 400: 'Bad Request'>",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-24 09:46",
+      "engine": "claude",
+      "text": "進場區 47700.0–47900.0；停損 48200.0；目標 46133.0/45666.0/44468.0",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-24 09:46",
+      "engine": "claude",
+      "text": "進場區 0.2805–0.283；停損 0.277；目標 0.2879/0.308/0.3242",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-24 10:36",
+      "engine": "claude",
+      "text": "錯誤：FIGR_HELOC: <HTTPError 400: 'Bad Request'>；LEO: <HTTPError 400: 'Bad Request'>",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-24 10:36",
+      "engine": "claude",
+      "text": "進場區 47700.0–47900.0；停損 48200.0；目標 46133.0/45666.0/44468.0",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-24 10:36",
+      "engine": "claude",
+      "text": "進場區 0.2805–0.283；停損 0.277；目標 0.2879/0.308/0.3242",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-24 10:36",
+      "engine": "claude",
+      "text": "**停損：** 1,650，在兩個前高外側，離進場約 0.7 個日線 ATR。",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-24 10:36",
+      "engine": "claude",
+      "text": "**停損：** 49,700，在 12/19 的掃單高點 49,588 外側。距離 1,800，約 1.7 個 4 小時 ATR。",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-24 10:36",
+      "engine": "claude",
+      "text": "**評分 6/10（accept: false）：** 結構清晰度 2、R:R 1、HTF 2、流動性目標 1。折價區追空的位置扣分，距離停損也偏寬。",
+      "kind": "error"
+    }
+  ],
+  "compare": {
+    "active": false
+  }
+}
