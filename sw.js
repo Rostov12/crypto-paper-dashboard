@@ -1,5 +1,5 @@
 // Minimal service worker: cache shell, pass-through data.json
-const CACHE = 'crypto-paper-v2';
+const CACHE = 'crypto-paper-v3';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL.filter(x => !x.startsWith('icon')))));

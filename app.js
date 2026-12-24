@@ -1,4 +1,13 @@
 // 加密模擬單面板 — 純前端讀 data.json
+const DIRECTION_LABEL = { short: '做空', long: '做多', bullish: '偏多', bearish: '偏空' };
+const STATUS_LABEL = {
+  pending: '等待進場', open: '持倉中', filled: '持倉中',
+  stopped: '停損', closed_tp: '達成目標',
+  expired: '過期作廢', rejected: '未採用',
+  tp1: '達目標1', tp2: '達目標2', tp3: '達目標3',
+};
+const dirZh = d => DIRECTION_LABEL[(d || '').toLowerCase()] || d || '—';
+const statusZh = s => STATUS_LABEL[(s || '').toLowerCase()] || s || '—';
 const $ = s => document.querySelector(s);
 const el = (tag, cls, text) => {
   const n = document.createElement(tag);
@@ -27,11 +36,11 @@ function renderOpen(data) {
   for (const p of rows) {
     const tr = el('tr');
     const tdId = el('td'); tdId.append(badge('b-' + p.engine, p.engine), ' ', document.createTextNode(p.id)); tr.append(tdId);
-    const tdSym = el('td'); tdSym.append(p.symbol, ' ', badge('b-' + p.direction, p.direction.toUpperCase())); tr.append(tdSym);
+    const tdSym = el('td'); tdSym.append(p.symbol, ' ', badge('b-' + p.direction, dirZh(p.direction))); tr.append(tdSym);
     tr.append(el('td', null, (p.entry_zone || []).map(x => fmtNum(x, 5)).join('–')));
     tr.append(el('td', 'num', fmtNum(p.stop, 5)));
     tr.append(el('td', null, (p.targets || []).map(x => fmtNum(x, 5)).join(' / ')));
-    tr.append(el('td', null, '').appendChild(badge('b-' + p.status, p.status)).parentNode);
+    tr.append(el('td', null, '').appendChild(badge('b-' + p.status, statusZh(p.status))).parentNode);
     tb.append(tr);
     if (p.rationale) {
       const r = el('tr'); const c = el('td', 'rationale'); c.colSpan = 6; c.textContent = p.rationale; r.append(c); tb.append(r);
@@ -56,8 +65,8 @@ function renderDone(data) {
   for (const p of rows) {
     const tr = el('tr');
     const tdId = el('td'); tdId.append(badge('b-' + p.engine, p.engine), ' ', document.createTextNode(p.id)); tr.append(tdId);
-    const tdSym = el('td'); tdSym.append(p.symbol, ' ', badge('b-' + p.direction, p.direction.toUpperCase())); tr.append(tdSym);
-    tr.append(el('td', null, '').appendChild(badge('b-' + p.status, p.status)).parentNode);
+    const tdSym = el('td'); tdSym.append(p.symbol, ' ', badge('b-' + p.direction, dirZh(p.direction))); tr.append(tdSym);
+    tr.append(el('td', null, '').appendChild(badge('b-' + p.status, statusZh(p.status))).parentNode);
     tr.append(el('td', 'num', fmtR(p.actual_r)));
     tr.append(el('td', null, (p.created_at || '').slice(0, 10) + ' → ' + (p.closed_at || '').slice(0, 10)));
     tb.append(tr);
@@ -104,7 +113,7 @@ function renderCompare(data) {
   if (c.disagreements && c.disagreements.length) {
     d.append(el('h3', null, '方向分歧'));
     const ul = el('ul');
-    for (const row of c.disagreements) ul.append(el('li', null, `${row.symbol}：claude = ${row.claude}，agy = ${row.agy}`));
+    for (const row of c.disagreements) ul.append(el('li', null, `${row.symbol}：claude = ${dirZh(row.claude)}，agy = ${dirZh(row.agy)}`));
     d.append(ul);
   }
   if (c.only_claude && c.only_claude.length) {
