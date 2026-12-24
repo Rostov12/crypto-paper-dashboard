@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 22:06 +0800",
+  "generated_at": "2026-12-25 00:00 +0800",
   "last_run_claude": "2026-12-24T21:51:00.366438+08:00",
   "last_run_agy": "2026-12-24T21:55:23.385203+08:00",
   "positions": [
@@ -509,13 +509,10 @@
   ],
   "compare": {
     "active": true,
-    "today_claude_count": 4,
-    "today_agy_count": 1,
+    "today_claude_count": 0,
+    "today_agy_count": 0,
     "disagreements": [],
-    "only_claude": [
-      "BTCUSDT",
-      "TRXUSDT"
-    ],
+    "only_claude": [],
     "only_agy": [],
     "claude": {
       "wr": 0.0,
@@ -529,7 +526,7 @@
     }
   },
   "alerts": {
-    "today_count": 5,
+    "today_count": 0,
     "recent": [
       {
         "ts": "2026-12-24 15:12 +0800",
