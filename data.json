@@ -155,14 +155,7 @@
     "active": false
   },
   "alerts": {
-    "today_count": 1,
-    "recent": [
-      {
-        "ts": "2026-12-24 11:20 +0800",
-        "engine": "test",
-        "kind": "smoke",
-        "msg": "這是測試警示，稍後會清掉"
-      }
-    ]
+    "today_count": 0,
+    "recent": []
   }
 }
