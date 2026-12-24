@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 21:59 +0800",
+  "generated_at": "2026-12-24 22:06 +0800",
   "last_run_claude": "2026-12-24T21:51:00.366438+08:00",
   "last_run_agy": "2026-12-24T21:55:23.385203+08:00",
   "positions": [
@@ -23,7 +23,7 @@
         {
           "ts": "12-24 13:00",
           "type": "entry",
-          "price": 47800.0
+          "price": 47700
         },
         {
           "ts": "12-24 18:00",
@@ -529,7 +529,7 @@
     }
   },
   "alerts": {
-    "today_count": 4,
+    "today_count": 5,
     "recent": [
       {
         "ts": "2026-12-24 15:12 +0800",
@@ -554,6 +554,12 @@
         "engine": "agy",
         "kind": "skill-fail",
         "msg": "agy 未安裝或不在 PATH"
+      },
+      {
+        "ts": "2026-12-24 22:05 +0800",
+        "engine": "system",
+        "kind": "retroactive-fix",
+        "msg": "BTC_short_20261224 entry 從 zone 中點 47800 回算為 1H 掃區 clamp 值 47700（min(max(low,ez_lo),ez_hi)）；R 不變 -1.00R"
       }
     ]
   }
