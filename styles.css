@@ -25,6 +25,7 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
 .b-stopped{background:#7f1d1d;color:#fecaca}
 .b-closed_tp{background:#1e3a8a;color:#bfdbfe}
 .b-expired{background:#374151;color:#9ca3af}
+.b-rejected{background:#422006;color:#fed7aa}
 .b-short{background:#7f1d1d;color:#fecaca}
 .b-long{background:#064e3b;color:#6ee7b7}
 .b-claude{background:#1e293b;color:#cbd5e1}

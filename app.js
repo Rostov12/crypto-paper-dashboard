@@ -49,27 +49,61 @@ function renderOpen(data) {
   t.append(tb); host.append(t);
 }
 
+const EXIT_LABEL = { stop: '停損', TP1: '達目標1', TP2: '達目標2', TP3: '達目標3' };
+
 function renderDone(data) {
-  const rows = (data.positions || []).filter(p => p.status === 'stopped' || p.status === 'closed_tp' || p.status === 'expired');
-  const rs = rows.map(p => p.actual_r).filter(x => x != null);
-  $('#stat-wr').textContent = rows.length ? (rows.filter(p => p.actual_r != null && p.actual_r > 0).length / rows.length * 100).toFixed(0) + '%' : '—';
-  $('#stat-avgr').textContent = rs.length ? (rs.reduce((a, b) => a + b, 0) / rs.length).toFixed(2) + 'R' : '—';
-  $('#stat-sumr').textContent = rs.length ? (rs.reduce((a, b) => a + b, 0)).toFixed(2) + 'R' : '—';
-  drawRChart(rows.filter(p => p.actual_r != null).sort((a, b) => (a.closed_at || '').localeCompare(b.closed_at || '')));
+  const rows = (data.positions || []).filter(p => ['stopped', 'closed_tp', 'expired', 'rejected'].includes(p.status));
+  const rWithR = rows.filter(p => p.actual_r != null);
+  $('#stat-wr').textContent = rWithR.length ? (rWithR.filter(p => p.actual_r > 0).length / rWithR.length * 100).toFixed(0) + '%' : '—';
+  $('#stat-avgr').textContent = rWithR.length ? (rWithR.reduce((a, p) => a + p.actual_r, 0) / rWithR.length).toFixed(2) + 'R' : '—';
+  $('#stat-sumr').textContent = rWithR.length ? rWithR.reduce((a, p) => a + p.actual_r, 0).toFixed(2) + 'R' : '—';
+  drawRChart(rWithR.slice().sort((a, b) => (a.closed_at || '').localeCompare(b.closed_at || '')));
   const host = $('#done-table');
   host.innerHTML = '';
   if (!rows.length) { host.append(el('p', 'rationale', '尚無已結束的模擬單。')); return; }
   const t = el('table');
-  t.innerHTML = '<thead><tr><th>單號</th><th>幣／方向</th><th>結果</th><th class="num">實際 R</th><th>建立→結束</th></tr></thead>';
+  t.innerHTML = '<thead><tr><th>單號</th><th>幣／方向</th><th>進場區</th><th class="num">停損</th><th>目標</th><th>結果</th></tr></thead>';
   const tb = el('tbody');
   for (const p of rows) {
     const tr = el('tr');
     const tdId = el('td'); tdId.append(badge('b-' + p.engine, p.engine), ' ', document.createTextNode(p.id)); tr.append(tdId);
     const tdSym = el('td'); tdSym.append(p.symbol, ' ', badge('b-' + p.direction, dirZh(p.direction))); tr.append(tdSym);
-    tr.append(el('td', null, '').appendChild(badge('b-' + p.status, statusZh(p.status))).parentNode);
-    tr.append(el('td', 'num', fmtR(p.actual_r)));
-    tr.append(el('td', null, (p.created_at || '').slice(0, 10) + ' → ' + (p.closed_at || '').slice(0, 10)));
+    tr.append(el('td', null, (p.entry_zone || []).map(x => fmtNum(x, 5)).join('–')));
+    tr.append(el('td', 'num', fmtNum(p.stop, 5)));
+    tr.append(el('td', null, (p.targets || []).map(x => fmtNum(x, 5)).join(' / ')));
+    const tdResult = el('td');
+    tdResult.append(badge('b-' + p.status, statusZh(p.status)));
+    if (p.actual_r != null) { tdResult.append(' ', el('span', 'num', fmtR(p.actual_r))); }
+    tr.append(tdResult);
     tb.append(tr);
+    // detail row — timeline + exit detail
+    const parts = [];
+    if (p.created_at) parts.push('建立 ' + p.created_at.slice(0, 16).replace('T', ' '));
+    const fills = p.fills || [];
+    const ent = fills.find(f => f.type === 'entry');
+    if (ent) parts.push('實際進場 ' + ent.ts + ' @ ' + fmtNum(ent.price, 5));
+    const exits = fills.filter(f => f.type !== 'entry');
+    if (exits.length) {
+      const last = exits[exits.length - 1];
+      const lab = EXIT_LABEL[last.type] || last.type;
+      parts.push('實際出場 ' + last.ts + ' @ ' + fmtNum(last.price, 5) + '（' + lab + '）');
+      if (exits.length > 1) {
+        const mid = exits.slice(0, -1).map(f => (EXIT_LABEL[f.type] || f.type) + ' ' + f.ts + '@' + fmtNum(f.price, 5)).join('、');
+        parts.push('先前達陣：' + mid);
+      }
+    } else if (p.status === 'rejected') {
+      parts.push('未採用（未進場）');
+    } else if (p.status === 'expired') {
+      parts.push('過期作廢（未觸發進場）');
+    } else if (p.status === 'stopped' || p.status === 'closed_tp') {
+      parts.push('（缺出場 fill 紀錄）');
+    }
+    const dr = el('tr'); const dc = el('td', 'rationale'); dc.colSpan = 6;
+    dc.textContent = parts.join('　/　');
+    dr.append(dc); tb.append(dr);
+    if (p.rationale) {
+      const r = el('tr'); const c = el('td', 'rationale'); c.colSpan = 6; c.textContent = '策略：' + p.rationale; r.append(c); tb.append(r);
+    }
   }
   t.append(tb); host.append(t);
 }
