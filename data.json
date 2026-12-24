@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 15:11 +0800",
+  "generated_at": "2026-12-24 15:12 +0800",
   "last_run_claude": "2026-12-24T15:06:19.218747+08:00",
   "last_run_agy": "2026-12-24T15:06:23.197661+08:00",
   "positions": [
@@ -368,7 +368,26 @@
     }
   },
   "alerts": {
-    "today_count": 0,
-    "recent": []
+    "today_count": 3,
+    "recent": [
+      {
+        "ts": "2026-12-24 15:12 +0800",
+        "engine": "system",
+        "kind": "import-fail",
+        "msg": "11:30–15:00 TW 追蹤停擺：python3 -I 下 import alerts 失敗（sys.path[0] 被剝離）；15:00 已修。"
+      },
+      {
+        "ts": "2026-12-24 15:12 +0800",
+        "engine": "claude",
+        "kind": "scan-missed",
+        "msg": "14:30 TW 掃盤未執行（同一 import 錯誤），已於 15:06 TW 手動補跑。"
+      },
+      {
+        "ts": "2026-12-24 15:12 +0800",
+        "engine": "agy",
+        "kind": "scan-missed",
+        "msg": "14:30 TW 掃盤未執行（同一 import 錯誤），已於 15:07 TW 手動補跑。"
+      }
+    ]
   }
 }
