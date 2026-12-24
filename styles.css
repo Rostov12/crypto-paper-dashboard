@@ -40,6 +40,11 @@ canvas{display:block;width:100%;max-width:100%;background:var(--card);border-rad
 .log-item .ts{color:var(--muted);font-size:11px}
 .log-item.err{border-left:3px solid var(--down)}
 .rationale{color:var(--muted);font-size:12px;margin-top:4px}
+.alert-banner{background:#7f1d1d;color:#fecaca;border-bottom:1px solid #991b1b;padding:10px 14px;font-size:13px}
+.alert-banner.hidden{display:none}
+.alert-banner h4{margin:0 0 4px;font-size:14px;color:#fff}
+.alert-banner ul{margin:4px 0 0;padding-left:18px}
+.alert-banner li{margin-bottom:2px;font-size:12px}
 footer{padding:16px;color:var(--muted);font-size:11px;text-align:center}
 @media (min-width:640px){
   body{font-size:16px}

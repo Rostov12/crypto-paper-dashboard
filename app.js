@@ -162,12 +162,32 @@ function renderLogs(data) {
   }
 }
 
+function renderAlerts(data) {
+  const banner = $('#alert-banner');
+  if (!banner) return;
+  const a = data.alerts || {};
+  const recent = a.recent || [];
+  const today = a.today_count || 0;
+  if (!recent.length && !today) { banner.classList.add('hidden'); banner.innerHTML = ''; return; }
+  banner.classList.remove('hidden');
+  banner.innerHTML = '';
+  const h = el('h4', null, today ? `⚠️ 今日 ${today} 筆掃盤/追蹤失敗` : `最近 ${recent.length} 筆失敗（今日 0）`);
+  banner.append(h);
+  const ul = el('ul');
+  recent.slice(-5).reverse().forEach(x => {
+    const li = el('li', null, `${x.ts} · ${x.engine} · ${x.kind} · ${x.msg}`);
+    ul.append(li);
+  });
+  banner.append(ul);
+}
+
 async function load() {
   try {
     const r = await fetch('data.json?_=' + Date.now());
     const data = await r.json();
     $('#meta-updated').textContent = '最後更新：' + (data.generated_at || '—');
     $('#meta-engine').textContent = 'claude 最後掃盤：' + (data.last_run_claude || '—') + '　/　agy 最後掃盤：' + (data.last_run_agy || '—');
+    renderAlerts(data);
     renderOpen(data);
     renderDone(data);
     renderCompare(data);
