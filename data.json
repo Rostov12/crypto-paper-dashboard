@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 11:15 +0800",
+  "generated_at": "2026-12-24 11:20 +0800",
   "last_run_claude": "2026-12-24T10:36:16.750967+08:00",
   "last_run_agy": null,
   "positions": [
@@ -153,5 +153,16 @@
   ],
   "compare": {
     "active": false
+  },
+  "alerts": {
+    "today_count": 1,
+    "recent": [
+      {
+        "ts": "2026-12-24 11:20 +0800",
+        "engine": "test",
+        "kind": "smoke",
+        "msg": "這是測試警示，稍後會清掉"
+      }
+    ]
   }
 }
