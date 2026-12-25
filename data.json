@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25 01:15 +0800",
-  "last_run_claude": "2026-12-24T21:51:00.366438+08:00",
-  "last_run_agy": "2026-12-24T21:55:23.385203+08:00",
+  "generated_at": "2026-12-25 08:45 +0800",
+  "last_run_claude": "2026-12-25T08:30:07.353905+08:00",
+  "last_run_agy": "2026-12-25T08:30:07.389301+08:00",
   "positions": [
     {
       "engine": "claude",
@@ -137,39 +137,39 @@
     }
   ],
   "latest_bias": {
-    "ts": "2026-12-24 21:55 UTC+08:00 · engine=agy",
+    "ts": "2026-12-25 08:30 UTC+08:00 · engine=claude",
     "rows": [
       {
         "sym": "BTC",
-        "last": 48650.0,
+        "last": 49190.0,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "折價"
       },
       {
         "sym": "ETH",
-        "last": 1568.0,
+        "last": 1558.0,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "溢價"
       },
       {
         "sym": "BNB",
-        "last": 464.4,
+        "last": 462.8,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "折價"
       },
       {
         "sym": "XRP",
-        "last": 0.7926,
+        "last": 0.8085,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "折價"
       },
       {
         "sym": "SOL",
-        "last": 60.47,
+        "last": 61.13,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "折價"
@@ -183,7 +183,7 @@
       },
       {
         "sym": "TRX",
-        "last": 0.2848,
+        "last": 0.286,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "溢價"
@@ -192,15 +192,15 @@
         "sym": "HYPE",
         "last": null,
         "ema_side": null,
-        "trend": "資料不足 (92 根)",
+        "trend": "資料不足 (93 根)",
         "pos": "—"
       },
       {
         "sym": "ZEC",
-        "last": 758.8,
+        "last": 805.4,
         "ema_side": "下",
-        "trend": "區間擴張",
-        "pos": "折價"
+        "trend": "偏空 LH/LL",
+        "pos": "溢價"
       },
       {
         "sym": "LEO",
@@ -212,108 +212,6 @@
     ]
   },
   "recent_events": [
-    {
-      "ts": "2026-12-24 09:30",
-      "engine": "claude",
-      "text": "進場區 47700.0–47900.0；停損 48200.0；目標 46133.0/45666.0/44468.0",
-      "kind": "error"
-    },
-    {
-      "ts": "2026-12-24 09:30",
-      "engine": "claude",
-      "text": "進場區 0.2805–0.283；停損 0.277；目標 0.2879/0.308/0.3242",
-      "kind": "error"
-    },
-    {
-      "ts": "2026-12-24 09:46",
-      "engine": "claude",
-      "text": "錯誤：FIGR_HELOC: <HTTPError 400: 'Bad Request'>；LEO: <HTTPError 400: 'Bad Request'>",
-      "kind": "error"
-    },
-    {
-      "ts": "2026-12-24 09:46",
-      "engine": "claude",
-      "text": "進場區 47700.0–47900.0；停損 48200.0；目標 46133.0/45666.0/44468.0",
-      "kind": "error"
-    },
-    {
-      "ts": "2026-12-24 09:46",
-      "engine": "claude",
-      "text": "進場區 0.2805–0.283；停損 0.277；目標 0.2879/0.308/0.3242",
-      "kind": "error"
-    },
-    {
-      "ts": "2026-12-24 10:36",
-      "engine": "claude",
-      "text": "錯誤：FIGR_HELOC: <HTTPError 400: 'Bad Request'>；LEO: <HTTPError 400: 'Bad Request'>",
-      "kind": "error"
-    },
-    {
-      "ts": "2026-12-24 10:36",
-      "engine": "claude",
-      "text": "進場區 47700.0–47900.0；停損 48200.0；目標 46133.0/45666.0/44468.0",
-      "kind": "error"
-    },
-    {
-      "ts": "2026-12-24 10:36",
-      "engine": "claude",
-      "text": "進場區 0.2805–0.283；停損 0.277；目標 0.2879/0.308/0.3242",
-      "kind": "error"
-    },
-    {
-      "ts": "2026-12-24 10:36",
-      "engine": "claude",
-      "text": "**停損：** 1,650，在兩個前高外側，離進場約 0.7 個日線 ATR。",
-      "kind": "error"
-    },
-    {
-      "ts": "2026-12-24 10:36",
-      "engine": "claude",
-      "text": "**停損：** 49,700，在 12/19 的掃單高點 49,588 外側。距離 1,800，約 1.7 個 4 小時 ATR。",
-      "kind": "error"
-    },
-    {
-      "ts": "2026-12-24 10:36",
-      "engine": "claude",
-      "text": "**評分 6/10（accept: false）：** 結構清晰度 2、R:R 1、HTF 2、流動性目標 1。折價區追空的位置扣分，距離停損也偏寬。",
-      "kind": "error"
-    },
-    {
-      "ts": "2026-12-24 15:01",
-      "engine": "claude",
-      "text": "BTCUSDT short entry 觸發 12-24 13:00 @ 47800",
-      "kind": "info"
-    },
-    {
-      "ts": "2026-12-24 15:06",
-      "engine": "claude",
-      "text": "錯誤：FIGR_HELOC 日線: <HTTPError 400: 'Bad Request'>；FIGR_HELOC 週線: <HTTPError 400: 'Bad Request'>；LEO 日線: <HTTPError 400: 'Bad Request'>；LEO 週線: <HTTPError 400: 'Bad Request'>",
-      "kind": "error"
-    },
-    {
-      "ts": "2026-12-24 15:06",
-      "engine": "claude",
-      "text": "進場區 47700.0–47900.0；停損 48200.0；目標 46133.0/45666.0/44468.0",
-      "kind": "error"
-    },
-    {
-      "ts": "2026-12-24 15:06",
-      "engine": "claude",
-      "text": "進場區 0.2805–0.283；停損 0.277；目標 0.2879/0.308/0.3242",
-      "kind": "error"
-    },
-    {
-      "ts": "2026-12-24 15:06",
-      "engine": "claude",
-      "text": "進場區 1580–1610；停損 1650；目標 1483/1446/1304.55",
-      "kind": "error"
-    },
-    {
-      "ts": "2026-12-24 15:06",
-      "engine": "claude",
-      "text": "**停損：** 48,300，在 FVG 外側，離進場約 1.8 個 1h ATR。",
-      "kind": "error"
-    },
     {
       "ts": "2026-12-24 15:06",
       "engine": "claude",
@@ -511,6 +409,108 @@
       "engine": "claude",
       "text": "ETHUSDT short entry 觸發 12-25 01:00 @ 1582.3",
       "kind": "info"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "claude",
+      "text": "錯誤：FIGR_HELOC 日線: <HTTPError 400: 'Bad Request'>；FIGR_HELOC 週線: <HTTPError 400: 'Bad Request'>；LEO 日線: <HTTPError 400: 'Bad Request'>；LEO 週線: <HTTPError 400: 'Bad Request'>",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "claude",
+      "text": "進場區 47700.0–47900.0；停損 48200.0；目標 46133.0/45666.0/44468.0",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "claude",
+      "text": "進場區 0.2805–0.283；停損 0.277；目標 0.2879/0.308/0.3242",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "claude",
+      "text": "進場區 1580–1610；停損 1650；目標 1483/1446/1304.55",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "claude",
+      "text": "進場區 47610–47930；停損 48300；目標 46133/45666/44468",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "claude",
+      "text": "BTC 昨天的空單已被打掉（停損 48,200）。現價 49,213 已站上 1 小時前高 49,965 以下的區域，所以我沒有重用舊劇本。",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "claude",
+      "text": "**停損：** 1,625，在 1 小時前高 1,603.64 外側。離平均進場 30.5，約 1.7 個 1 小時 ATR。",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "claude",
+      "text": "**注意：** 這跟 positions.json 裡已開的 ETH 空單（1,582 進場、停損 1,650）是同一個押注。兩筆要合併算風險，不要疊加。",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "claude",
+      "text": "**停損：** 192.0，離平均進場 2.9，約 1.5 個 1 小時 ATR。",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "claude",
+      "text": "**扣分原因：** 停損 192 比日線擺動高點 193.6 還低，結構外側不夠乾淨。位置只比中點高一點點，現價離進場區也不遠。",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "claude",
+      "text": "**BTC：** 目前在折價區，空單要等到 49,965–50,600 才有掃流動性的位置。那裡離現價偏遠，未平倉量 7 天又增 12.5%，加上昨天剛被停損，我給 6 分以下，不列入。",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "agy",
+      "text": "錯誤：FIGR_HELOC 日線: <HTTPError 400: 'Bad Request'>；FIGR_HELOC 週線: <HTTPError 400: 'Bad Request'>；LEO 日線: <HTTPError 400: 'Bad Request'>；LEO 週線: <HTTPError 400: 'Bad Request'>",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "agy",
+      "text": "進場區 1585–1605；停損 1643；目標 1483.4/1446.3/1362.3",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "agy",
+      "text": "**劇本 1（accept）：ETHUSDT 做空**｜觸發：回測 1H Bearish OB／OTE 區 `1,574–1,590` 出現 1H 受阻轉弱｜進場 `1,574–1,590`｜停損 `1,625`｜目標 `1,483.4 / 1,446.3 / 1,362.3`｜R:R `2.29 / 3.16 / 5.11`｜**8/10**",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "agy",
+      "text": "**劇本 2（觀察，不 accept）：TRXUSDT 做空**｜觸發：日線／週線空方 FVG 重疊區 `0.2860–0.2882` 受阻並出現 1H 收盤跌破 `0.2847`／`0.2819` 轉弱｜進場 `0.2860–0.2882`｜停損 `0.2896`｜目標 `0.2819 / 0.2799 / 0.2768`｜R:R `2.08 / 2.88 / 4.12`｜**6/10**",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "agy",
+      "text": "**停損：** `1,625`（置於掃高極值 `1,603.64` 外側留二次掃單緩衝；風險 `43.0`，約 `0.51` 個日線 ATR、`1.22` 個 4H ATR，符合 ≥ 0.5 ATR 規範）",
+      "kind": "error"
+    },
+    {
+      "ts": "2026-12-25 08:30",
+      "engine": "agy",
+      "text": "**停損：** `0.2896`（置於日線空方 FVG 上緣 `0.2885` 外側；風險 `0.0025`，約 `0.65` 個日線 ATR、`1.63` 個 4H ATR，符合 ≥ 0.5 ATR 規範）",
+      "kind": "error"
     }
   ],
   "compare": {
