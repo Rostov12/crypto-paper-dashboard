@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 08:45 +0800",
+  "generated_at": "2026-12-25 10:00 +0800",
   "last_run_claude": "2026-12-25T08:30:07.353905+08:00",
   "last_run_agy": "2026-12-25T08:30:07.389301+08:00",
   "positions": [
@@ -52,7 +52,7 @@
         0.308,
         0.3242
       ],
-      "status": "pending",
+      "status": "expired",
       "fills": [],
       "created_at": "2026-12-24T09:30:09.416118+08:00",
       "closed_at": null,
@@ -137,7 +137,7 @@
     }
   ],
   "latest_bias": {
-    "ts": "2026-12-25 08:30 UTC+08:00 · engine=claude",
+    "ts": "2026-12-25 08:30 UTC+08:00 · engine=agy",
     "rows": [
       {
         "sym": "BTC",
