@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 21:45 +0800",
+  "generated_at": "2026-12-26 00:00 +0800",
   "last_run_claude": "2026-12-25T21:30:04.944807+08:00",
   "last_run_agy": "2026-12-25T21:30:04.985006+08:00",
   "positions": [
@@ -588,16 +588,11 @@
   ],
   "compare": {
     "active": true,
-    "today_claude_count": 2,
-    "today_agy_count": 1,
+    "today_claude_count": 0,
+    "today_agy_count": 0,
     "disagreements": [],
-    "only_claude": [
-      "SOLUSDT",
-      "XRPUSDT"
-    ],
-    "only_agy": [
-      "ETHUSDT"
-    ],
+    "only_claude": [],
+    "only_agy": [],
     "claude": {
       "wr": 0.0,
       "avg_r": -1.0,
