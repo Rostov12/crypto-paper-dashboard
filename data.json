@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 21:45 +0800",
+  "generated_at": "2026-12-26 22:00 +0800",
   "last_run_claude": "2026-12-26T21:30:08.549888+08:00",
   "last_run_agy": "2026-12-26T21:30:08.539094+08:00",
   "positions": [
@@ -200,7 +200,7 @@
         1446.3,
         1362.3
       ],
-      "status": "pending",
+      "status": "expired",
       "fills": [],
       "created_at": "2026-12-25T21:30:04.985006+08:00",
       "closed_at": null,
