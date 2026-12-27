@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 14:45 +0800",
+  "generated_at": "2026-12-27 16:15 +0800",
   "last_run_claude": "2026-12-27T14:30:05.226280+08:00",
   "last_run_agy": "2026-12-27T14:30:05.250017+08:00",
   "positions": [
@@ -223,8 +223,14 @@
         1446.3,
         1362.3
       ],
-      "status": "pending",
-      "fills": [],
+      "status": "open",
+      "fills": [
+        {
+          "ts": "12-27 16:00",
+          "type": "entry",
+          "price": 1590.81
+        }
+      ],
       "created_at": "2026-12-27T08:30:04.846990+08:00",
       "closed_at": null,
       "actual_r": null,
@@ -308,12 +314,6 @@
     ]
   },
   "recent_events": [
-    {
-      "ts": "2026-12-26 21:30",
-      "engine": "claude",
-      "text": "進場區 60.25–60.35；停損 59.4；目標 62.26",
-      "kind": "error"
-    },
     {
       "ts": "2026-12-26 21:30",
       "engine": "claude",
@@ -607,6 +607,12 @@
       "engine": "agy",
       "text": "R:R（風險報酬比）：**2.0 / 2.5**（停損 `0.549` 日線 ATR 合理，T1 `3.02R`、T2 `3.90R`、T3 `4.89R`）",
       "kind": "error"
+    },
+    {
+      "ts": "2026-12-27 16:00",
+      "engine": "agy",
+      "text": "ETHUSDT short entry 觸發 12-27 16:00 @ 1590.8",
+      "kind": "info"
     }
   ],
   "compare": {
