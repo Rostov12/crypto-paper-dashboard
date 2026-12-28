@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 10:15 +0800",
+  "generated_at": "2026-12-28 11:15 +0800",
   "last_run_claude": "2026-12-28T08:30:08.434473+08:00",
   "last_run_agy": "2026-12-27T21:30:07.369750+08:00",
   "positions": [
@@ -154,11 +154,16 @@
           "ts": "12-25 20:00",
           "type": "entry",
           "price": 0.83
+        },
+        {
+          "ts": "12-28 10:00",
+          "type": "TP1",
+          "price": 0.784
         }
       ],
       "created_at": "2026-12-25T14:30:04.994732+08:00",
-      "closed_at": null,
-      "actual_r": null,
+      "closed_at": "2026-12-28 10:00",
+      "actual_r": 1.8399999999999956,
       "score": 7,
       "rationale": "日線在 EMA125 下方 22.6%，為 LH/LL 熊市結構，目前反彈至日線空方 FVG（0.7641–0.8359）上緣與區間中點，並與 4H 前高 0.826 重疊。等 1H 出現結構轉換或被壓回再進場，目標為下方 1H/4H 流動性（0.784、0.7355、0.7152），第二目標 R:R 約 4。4H 收盤站上 0.855 即作廢，24 小時內未觸發即作廢。"
     },
@@ -253,39 +258,39 @@
     }
   ],
   "latest_bias": {
-    "ts": "2026-12-28 08:30 UTC+08:00 · engine=claude",
+    "ts": "2026-12-27 21:30 UTC+08:00 · engine=agy",
     "rows": [
       {
         "sym": "BTC",
-        "last": 49130.0,
+        "last": 49830.0,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "折價"
       },
       {
         "sym": "ETH",
-        "last": 1576.0,
+        "last": 1594.0,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "溢價"
       },
       {
         "sym": "BNB",
-        "last": 464.6,
+        "last": 469.4,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "折價"
       },
       {
         "sym": "XRP",
-        "last": 0.7878,
+        "last": 0.8058,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "折價"
       },
       {
         "sym": "SOL",
-        "last": 59.64,
+        "last": 60.49,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "折價"
@@ -299,7 +304,7 @@
       },
       {
         "sym": "TRX",
-        "last": 0.2865,
+        "last": 0.2875,
         "ema_side": "下",
         "trend": "區間收斂",
         "pos": "溢價"
@@ -308,12 +313,12 @@
         "sym": "HYPE",
         "last": null,
         "ema_side": null,
-        "trend": "資料不足 (96 根)",
+        "trend": "資料不足 (95 根)",
         "pos": "—"
       },
       {
         "sym": "ZEC",
-        "last": 790.5,
+        "last": 805.9,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "溢價"
@@ -328,12 +333,6 @@
     ]
   },
   "recent_events": [
-    {
-      "ts": "2026-12-27 08:30",
-      "engine": "agy",
-      "text": "**停損**：`0.836`（設於 12/25 反彈高點 `0.8329` 與 12/09 日線擺動高點 `0.8344` 上方；風險 `0.0205` = `0.557` 日線 ATR、`1.68` 4H ATR）",
-      "kind": "error"
-    },
     {
       "ts": "2026-12-27 08:30",
       "engine": "agy",
@@ -627,6 +626,12 @@
       "engine": "claude",
       "text": "**停損**：197.5。",
       "kind": "error"
+    },
+    {
+      "ts": "2026-12-28 11:00",
+      "engine": "claude",
+      "text": "XRPUSDT short ✓ TP1 達陣 12-28 10:00 @ 0.784",
+      "kind": "info"
     }
   ],
   "compare": {
@@ -637,9 +642,9 @@
     "only_claude": [],
     "only_agy": [],
     "claude": {
-      "wr": 0.0,
-      "avg_r": -1.0,
-      "n": 1
+      "wr": 50.0,
+      "avg_r": 0.4199999999999978,
+      "n": 2
     },
     "agy": {
       "wr": null,
