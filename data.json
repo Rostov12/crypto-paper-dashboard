@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 08:45 +0800",
+  "generated_at": "2026-12-28 10:15 +0800",
   "last_run_claude": "2026-12-28T08:30:08.434473+08:00",
   "last_run_agy": "2026-12-27T21:30:07.369750+08:00",
   "positions": [
@@ -177,8 +177,15 @@
         1446.3,
         1362.3
       ],
-      "status": "expired",
-      "fills": [],
+      "status": "open",
+      "fills": [
+        {
+          "ts": "12-24 23:00",
+          "type": "entry",
+          "price": 1585,
+          "_note": "12/28 回填"
+        }
+      ],
       "created_at": "2026-12-24T15:06:23.197661+08:00",
       "closed_at": null,
       "actual_r": null,
@@ -200,8 +207,15 @@
         1446.3,
         1362.3
       ],
-      "status": "expired",
-      "fills": [],
+      "status": "open",
+      "fills": [
+        {
+          "ts": "12-26 06:00",
+          "type": "entry",
+          "price": 1595,
+          "_note": "12/28 回填"
+        }
+      ],
       "created_at": "2026-12-25T21:30:04.985006+08:00",
       "closed_at": null,
       "actual_r": null,
