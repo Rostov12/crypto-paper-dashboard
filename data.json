@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 08:45 +0800",
+  "generated_at": "2026-12-31 09:00 +0800",
   "last_run_claude": "2026-12-31T08:30:07.962213+08:00",
   "last_run_agy": "2026-12-27T21:30:07.369750+08:00",
   "positions": [
@@ -205,7 +205,7 @@
         52.97,
         52.0
       ],
-      "status": "pending",
+      "status": "expired",
       "fills": [],
       "created_at": "2026-12-29T08:30:07.612600+08:00",
       "closed_at": null,
@@ -350,39 +350,39 @@
     }
   ],
   "latest_bias": {
-    "ts": "2026-12-31 08:30 UTC+08:00 · engine=claude",
+    "ts": "2026-12-27 21:30 UTC+08:00 · engine=agy",
     "rows": [
       {
         "sym": "BTC",
-        "last": 50670.0,
+        "last": 49830.0,
         "ema_side": "下",
-        "trend": "區間收斂",
+        "trend": "偏空 LH/LL",
         "pos": "折價"
       },
       {
         "sym": "ETH",
-        "last": 1615.0,
+        "last": 1594.0,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "溢價"
       },
       {
         "sym": "BNB",
-        "last": 467.5,
+        "last": 469.4,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "折價"
       },
       {
         "sym": "XRP",
-        "last": 0.763,
+        "last": 0.8058,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "折價"
       },
       {
         "sym": "SOL",
-        "last": 60.98,
+        "last": 60.49,
         "ema_side": "下",
         "trend": "偏空 LH/LL",
         "pos": "折價"
@@ -396,15 +396,8 @@
       },
       {
         "sym": "TRX",
-        "last": 0.2868,
+        "last": 0.2875,
         "ema_side": "下",
-        "trend": "偏多 HH/HL",
-        "pos": "溢價"
-      },
-      {
-        "sym": "ZEC",
-        "last": 976.5,
-        "ema_side": "上",
         "trend": "區間收斂",
         "pos": "溢價"
       },
@@ -412,8 +405,15 @@
         "sym": "HYPE",
         "last": null,
         "ema_side": null,
-        "trend": "資料不足 (99 根)",
+        "trend": "資料不足 (95 根)",
         "pos": "—"
+      },
+      {
+        "sym": "ZEC",
+        "last": 805.9,
+        "ema_side": "下",
+        "trend": "偏空 LH/LL",
+        "pos": "溢價"
       },
       {
         "sym": "LEO",
