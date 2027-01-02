@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02 14:45 +0800",
+  "generated_at": "2027-01-02 15:00 +0800",
   "last_run_claude": "2027-01-02T14:30:08.561191+08:00",
   "last_run_agy": "2026-12-27T21:30:07.369750+08:00",
   "positions": [
@@ -311,7 +311,7 @@
         1446.3,
         1304.5
       ],
-      "status": "pending",
+      "status": "expired",
       "fills": [],
       "created_at": "2026-12-31T14:30:08.631352+08:00",
       "closed_at": null,
@@ -424,81 +424,7 @@
       "rationale": "週線與日線雙雙收在 EMA125 下方（−35.3%／−15.5%）且日線維持偏空 LH/LL，現價 1,582.25 與進場區 1,585–1,600 皆穩居日線溢價區（56.8%–59.3%，中點 1,544.14 上方）。12/24–12/25 連兩日上掃 1,589.97 至 1,625.73 後全數以日線收回，12/26 11:00 收破 1,563.38 完成 1H 空方 CHoCH，今晨 02:00 反抽 1,592.00 測試 OTE 與 Bearish OB 再度收長上影回落，上方仍留未完全回補 1H 空頭 FVG（1,594.42–1,607.06）。停損 1,638（0.523 日線 ATR，位於 12/25 高點與 12/03 1D 空頭 FVG 上沿外側），T1/T2/T3 R:R 達 2.40/3.21/5.06 且全在 2.65 ATR 內，最新年化資費 +4.47%（3 日均 +5.08%）中性偏正、7 日幣本位 OI −4.38% 無空方擁擠；4H 收盤站上 1,638 或 24 小時內未觸發即作廢。"
     }
   ],
-  "latest_bias": {
-    "ts": "2027-01-02 14:30 UTC+08:00 · engine=claude",
-    "rows": [
-      {
-        "sym": "BTC",
-        "last": 46970.0,
-        "ema_side": "下",
-        "trend": "區間收斂",
-        "pos": "折價"
-      },
-      {
-        "sym": "ETH",
-        "last": 1528.0,
-        "ema_side": "下",
-        "trend": "偏空 LH/LL",
-        "pos": "溢價"
-      },
-      {
-        "sym": "BNB",
-        "last": 446.7,
-        "ema_side": "下",
-        "trend": "偏空 LH/LL",
-        "pos": "折價"
-      },
-      {
-        "sym": "XRP",
-        "last": 0.7193,
-        "ema_side": "下",
-        "trend": "偏空 LH/LL",
-        "pos": "折價"
-      },
-      {
-        "sym": "SOL",
-        "last": 57.58,
-        "ema_side": "下",
-        "trend": "偏空 LH/LL",
-        "pos": "折價"
-      },
-      {
-        "sym": "FIGR_HELOC",
-        "last": null,
-        "ema_side": null,
-        "trend": "ERR <HTTPError 400: 'Bad Request'>",
-        "pos": "—"
-      },
-      {
-        "sym": "TRX",
-        "last": 0.2823,
-        "ema_side": "下",
-        "trend": "偏多 HH/HL",
-        "pos": "溢價"
-      },
-      {
-        "sym": "HYPE",
-        "last": null,
-        "ema_side": null,
-        "trend": "資料不足 (101 根)",
-        "pos": "—"
-      },
-      {
-        "sym": "ZEC",
-        "last": 907.5,
-        "ema_side": "上",
-        "trend": "區間收斂",
-        "pos": "溢價"
-      },
-      {
-        "sym": "LEO",
-        "last": null,
-        "ema_side": null,
-        "trend": "ERR <HTTPError 400: 'Bad Request'>",
-        "pos": "—"
-      }
-    ]
-  },
+  "latest_bias": null,
   "recent_events": [
     {
       "ts": "2027-01-01 21:30",
